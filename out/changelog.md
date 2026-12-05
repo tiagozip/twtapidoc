@@ -1,3 +1,24 @@
+## 2026-12-05
+### GraphQL API
+#### add
+- None
+#### remove
+- CreateDraftTweet
+- CreateScheduledTweet
+- DeleteDraftTweet
+- DeleteDraftTweets
+- DeleteScheduledTweet
+- EditDraftTweet
+- EditScheduledTweet
+- FetchDraftTweets
+- FetchScheduledTweets
+
+### Feature Switch
+#### add
+- None
+#### remove
+- None
+
 ## 2026-11-21
 ### GraphQL API
 #### add
