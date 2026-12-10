@@ -1,3 +1,17 @@
+## 2026-12-10
+### GraphQL API
+#### add
+- GrokBotInXChatSettings
+- GrokBotInXChatSettings
+#### remove
+- None
+
+### Feature Switch
+#### add
+- None
+#### remove
+- None
+
 ## 2026-12-05
 ### GraphQL API
 #### add
