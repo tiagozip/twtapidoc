@@ -1,3 +1,16 @@
+## 2026-12-17
+### GraphQL API
+#### add
+- None
+#### remove
+- None
+
+### Feature Switch
+#### add
+- responsive_web_jetfuel_supplementary_frame_enabled
+#### remove
+- None
+
 ## 2026-12-10
 ### GraphQL API
 #### add
