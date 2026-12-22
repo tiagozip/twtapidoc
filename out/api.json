@@ -316,8 +316,8 @@
       "features": {}
     },
     "CreateNoteTweet": {
-      "url": "https://x.com/i/api/graphql/seOZkIS8AysCGfPo6yYPVA/CreateNoteTweet",
-      "queryId": "seOZkIS8AysCGfPo6yYPVA",
+      "url": "https://x.com/i/api/graphql/-4w2t0NQA1bRTDQm7ANSiQ/CreateNoteTweet",
+      "queryId": "-4w2t0NQA1bRTDQm7ANSiQ",
       "method": "POST",
       "features": {
         "premium_content_api_read_enabled": false,
@@ -367,8 +367,8 @@
       "features": {}
     },
     "CreateTweet": {
-      "url": "https://x.com/i/api/graphql/l4hk8uVGvR-a8kzQ4nOhPA/CreateTweet",
-      "queryId": "l4hk8uVGvR-a8kzQ4nOhPA",
+      "url": "https://x.com/i/api/graphql/XDnXQiTvqHPuGYj-cyt0dQ/CreateTweet",
+      "queryId": "XDnXQiTvqHPuGYj-cyt0dQ",
       "method": "POST",
       "features": {
         "premium_content_api_read_enabled": false,
@@ -6650,7 +6650,7 @@
     }
   },
   "header": {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
     "accept-language": "en,en-US;q=0.9",
     "cache-control": "no-cache",
     "origin": "https://x.com",
